@@ -1,0 +1,1 @@
+[[phaidra ui.js]] - config file example
