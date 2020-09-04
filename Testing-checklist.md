@@ -51,6 +51,7 @@
 
 * facets
 * user search
+* select objects; collection/object list add/remove
 
 ## Groups
 
