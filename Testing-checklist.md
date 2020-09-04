@@ -88,7 +88,9 @@
 * identifiers should be listed top right
   * if DOI -> possibility to request bibtex or citation in a chosen format
 
-* md5 down left (if simple object)
+* md5 checksum displayed down left (if simple object)
+
+* display of system metadata (depositor, content model, created date, ...)
 
 * display of 'managed by' if object is in admin set (institutional repository, theses,...)
 
@@ -97,3 +99,8 @@
 * download  (if user is authorized)
   * download of scaled versions if image
   * download of webversion if available
+
+## Usage statistics
+
+* display of views/downloads
+  * click on "Usage statistics" label -> page with downloads/views per country
