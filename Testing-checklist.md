@@ -100,6 +100,8 @@
   * download of scaled versions if image
   * download of webversion if available
 
+* if object doesn't exist or has inactive/deleted state, then display an error message
+
 ## Usage statistics
 
 * display of views/downloads
